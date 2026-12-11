@@ -6,6 +6,7 @@ using System.Collections.Generic;
 using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
+using System.Windows.Forms;
 
 // This file handles:
 // Loading Data, Training, Evaluating, Predicting, Retraining
@@ -84,13 +85,15 @@ namespace A3
 
         public void Retrain(string text, bool sentiment)
         {
+            text = text.Replace("\t", " ")
+               .Replace("\r", "")
+               .Replace("\n", " ");
+
             string row =
-        Environment.NewLine +
-        $"{(sentiment ? 1 : 0)}\t{text}\tTRUE";
+                Environment.NewLine +
+                $"{(sentiment ? 1 : 0)}\t{text}\tTRUE";
 
             File.AppendAllText(dataPath, row);
-
-            MessageBox.Show("Row Added");
 
             TrainModel();
 

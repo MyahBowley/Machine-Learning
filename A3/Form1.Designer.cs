@@ -34,7 +34,6 @@
             lblConfidence = new Label();
             txtToxicConfidence = new TextBox();
             txtNonToxicConfidence = new TextBox();
-            txtRetrainInput = new TextBox();
             btnRetrain = new Button();
             rbToxic = new RadioButton();
             rbNonToxic = new RadioButton();
@@ -98,14 +97,6 @@
             txtNonToxicConfidence.Size = new Size(100, 23);
             txtNonToxicConfidence.TabIndex = 5;
             // 
-            // txtRetrainInput
-            // 
-            txtRetrainInput.Location = new Point(45, 183);
-            txtRetrainInput.Name = "txtRetrainInput";
-            txtRetrainInput.ReadOnly = true;
-            txtRetrainInput.Size = new Size(282, 23);
-            txtRetrainInput.TabIndex = 6;
-            // 
             // btnRetrain
             // 
             btnRetrain.Location = new Point(333, 183);
@@ -119,7 +110,7 @@
             // rbToxic
             // 
             rbToxic.AutoSize = true;
-            rbToxic.Location = new Point(132, 225);
+            rbToxic.Location = new Point(124, 187);
             rbToxic.Name = "rbToxic";
             rbToxic.Size = new Size(58, 19);
             rbToxic.TabIndex = 8;
@@ -130,7 +121,7 @@
             // rbNonToxic
             // 
             rbNonToxic.AutoSize = true;
-            rbNonToxic.Location = new Point(218, 225);
+            rbNonToxic.Location = new Point(210, 187);
             rbNonToxic.Name = "rbNonToxic";
             rbNonToxic.Size = new Size(90, 19);
             rbNonToxic.TabIndex = 9;
@@ -204,7 +195,6 @@
             Controls.Add(rbNonToxic);
             Controls.Add(rbToxic);
             Controls.Add(btnRetrain);
-            Controls.Add(txtRetrainInput);
             Controls.Add(txtNonToxicConfidence);
             Controls.Add(txtToxicConfidence);
             Controls.Add(lblConfidence);
@@ -226,7 +216,6 @@
         private Label lblConfidence;
         private TextBox txtToxicConfidence;
         private TextBox txtNonToxicConfidence;
-        private TextBox txtRetrainInput;
         private Button btnRetrain;
         private RadioButton rbToxic;
         private RadioButton rbNonToxic;

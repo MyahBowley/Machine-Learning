@@ -56,7 +56,7 @@ namespace A3
                 rbToxic.Checked;
 
             mlService.Retrain(
-                txtRetrainInput.Text,
+                txtReviewInput.Text,
                 sentiment);
 
             txtNewAccuracy.Text =
